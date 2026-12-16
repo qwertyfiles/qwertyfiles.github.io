@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zambier Chin games</title>
+<meta name="description" content="Mobile games by Zambier Chin: Bo the Balloon and Ice Tag Rush. Privacy policies and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#17121c);--ink:light-dark(#2b2233,#f4ecf7);--soft:light-dark(#6a5d72,#c2b5c9);--card:light-dark(#ffffff,#241b2b);--line:light-dark(#efe2d6,#382c40)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 20px 64px}
+h1,h2{font-family:Fredoka,"Nunito Sans",sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,6vw,48px);font-weight:700}
+.intro{color:var(--soft);margin:10px 0 36px;max-width:60ch}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.game .top{height:14px}
+.bo .top{background:linear-gradient(90deg,#ff7a59,#e8353f)}
+.ice .top{background:linear-gradient(90deg,#4fb3ef,#1b74c4)}
+.game div.body{padding:20px 22px 22px}
+.game h2{font-size:26px;font-weight:700}
+.game p{margin:8px 0 16px;color:var(--soft)}
+.game a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff}
+.bo a{background:#c62f39}.ice a{background:#1b74c4}
+.game a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+footer{margin-top:48px;color:var(--soft);font-size:15px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<h1>Zambier Chin games</h1>
+<p class="intro">Small, friendly games for Android. Each game's privacy policy explains exactly what it does with information.</p>
+<div class="games">
+ <section class="game bo">
+  <div class="top"></div>
+  <div class="body">
+   <h2>Bo the Balloon</h2>
+   <p>Flick a brave little balloon from the living room all the way to the Moon.</p>
+   <a href="bo-the-balloon/privacy/">Privacy policy</a>
+  </div>
+ </section>
+ <section class="game ice">
+  <div class="top"></div>
+  <div class="body">
+   <h2>Ice Tag Rush</h2>
+   <p>A freeze-tag playground game for players of all ages.</p>
+   <a href="ice-tag-rush/privacy/">Privacy policy</a>
+  </div>
+ </section>
+</div>
+<footer>Contact: <a href="mailto:zambierchin@gmail.com">zambierchin@gmail.com</a></footer>
+</main>
+</body>
+</html>

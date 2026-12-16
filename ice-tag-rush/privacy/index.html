@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Tag Rush privacy policy</title>
+<!-- Policy text: play-release-docs/privacy-policy-draft.md v4 (2026-12-10). Not legal advice. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, trustworthy; written for parents and players.
+   IDEA: the game's own pause card: a dark-outlined white sheet under an ice-blue sky.
+   PICTURE: "where information goes" — three lanes: your device, Google AdMob, Google Play.
+   COLOUR and TYPE: white sheet, ink #2b1d2e, ice blue #1b74c4 / sky #4fb3ef, game orange #ff8a1f; Silkscreen wordmark, Atkinson Hyperlegible text.
+   LAYOUT: sky band with wordmark and facts, diagram, then numbered sections in one 70-character column. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151c);--ink:light-dark(#2b1d2e,#eef3f7);--soft:light-dark(#5b5060,#aab6c2);
+--sky:light-dark(#4fb3ef,#123a5c);--sky2:light-dark(#9fd8fb,#0f2a42);--ice:light-dark(#1b74c4,#7cc8ff);--orange:#ff8a1f;--line:light-dark(#e3e8ee,#26313d);--card:light-dark(#f4f9fd,#16202a);--fill:light-dark(#fff1c2,#4a3b10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ice);text-underline-offset:2px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.text{max-width:68ch}
+header{background:linear-gradient(var(--sky),var(--sky2));color:#fff;border-bottom:6px solid var(--ink)}
+.mark{font:700 clamp(30px,6vw,52px)/1 Silkscreen,monospace;letter-spacing:.02em;margin:0 0 4px;color:#fff;text-shadow:3px 3px 0 #2b1d2e}
+.mark b{color:var(--orange);font-weight:700}
+header h1{font-size:clamp(24px,3.4vw,34px);line-height:1.1;margin:10px 0 18px;color:#fff;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0;font-size:16px}
+.facts div{display:flex;gap:8px;flex-wrap:wrap}.facts dt{opacity:.85}.facts dd{margin:0;font-weight:700}
+.blank{background:var(--fill);color:var(--ink);padding:0 6px;border-radius:4px;font-weight:700;white-space:nowrap}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap}
+nav.scroll a{flex:none;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--card);outline:2px solid var(--ice)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+.scroll{overflow-x:auto}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:44px 0 10px;text-wrap:balance}
+h2 span{font:700 .8em Silkscreen,monospace;color:var(--orange);margin-right:10px}
+h3{font-size:18px;margin:26px 0 6px}
+li{margin:4px 0}
+.lead{font-size:19px;margin:0 0 20px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:8px 0 4px}
+.lane{border:3px solid var(--ink);border-radius:14px;background:var(--card);padding:18px 18px 14px;position:relative;box-shadow:5px 5px 0 var(--ink)}
+.lane h3{margin:0 0 2px;font-size:19px}.lane p{margin:0 0 8px;color:var(--soft);font-size:15px}
+.lane ul{margin:0;padding-left:18px;font-size:15px}
+.tag{display:inline-block;font:700 12px Silkscreen,monospace;padding:3px 8px;border-radius:6px;margin-bottom:10px;color:#fff}
+.t1{background:#2b9a5b}.t2{background:var(--ice)}.t3{background:#c2560b}
+.lane svg{width:44px;height:44px;float:right;margin:-4px -4px 4px 8px}
+.note{font-size:15px;color:var(--soft);margin-top:12px}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:700}
+footer{border-top:6px solid var(--ink);background:var(--card);font-size:15px}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media print{nav.scroll{display:none}header{background:none;color:var(--ink)}.mark,header h1{color:var(--ink);text-shadow:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <p class="mark">ICE TAG <b>RUSH</b></p>
+  <h1>Privacy policy</h1>
+  <dl class="facts">
+   <div><dt>Effective date</dt><dd>11 December 2026</dd></div>
+   <div><dt>Developer</dt><dd>Zambier Chin</dd></div>
+   <div><dt>Contact</dt><dd><a href="mailto:zambierchin@gmail.com">zambierchin@gmail.com</a></dd></div>
+  </dl>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#in-short">In short</a><a href="#device">1. On your device</a><a href="#sharing">2. Sharing</a><a href="#ads">3. Advertising</a><a href="#purchase">4. Remove ads</a><a href="#children">5. Children</a><a href="#permissions">6. Permissions</a><a href="#choices">7. Your choices</a><a href="#retention">8. Retention</a><a href="#changes">9. Changes</a><a href="#contact">10. Contact</a>
+</nav>
+
+<main class="band">
+ <div class="wrap">
+  <section id="in-short">
+   <p class="lead text">Ice Tag Rush ("the game") is a freeze-tag playground game for Android, made for players of all ages, including children. This policy explains what information the game uses, where it goes, and the choices you have.</p>
+   <div class="flow" role="list">
+    <div class="lane" role="listitem">
+     <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="11" y="3" width="22" height="38" rx="5" fill="#2b1d2e"/><rect x="14" y="8" width="16" height="26" rx="2" fill="#9fd8fb"/><circle cx="22" cy="37.5" r="1.6" fill="#fff"/></svg>
+     <span class="tag t1">STAYS HERE</span>
+     <h3>Your device</h3>
+     <p>Saved only on your phone. Never sent to us or anyone else.</p>
+     <ul><li>Scores, records, achievements</li><li>Sound and tutorial settings</li><li>Remove-ads ownership (encrypted)</li><li>How often ads have been shown</li></ul>
+    </div>
+    <div class="lane" role="listitem">
+     <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="9" width="36" height="26" rx="4" fill="#2b1d2e"/><rect x="8" y="13" width="28" height="18" rx="2" fill="#4fb3ef"/><path d="M15 27l5-8 4 5 3-3 5 6z" fill="#fff"/></svg>
+     <span class="tag t2">ADS ONLY</span>
+     <h3>Google AdMob</h3>
+     <p>Only when online, sent directly to Google. Every player treated as a child; no personalised ads.</p>
+     <ul><li>IP address (approximate area)</li><li>Ad and app interactions</li><li>Crash and performance data</li><li>App set ID (not the advertising ID)</li></ul>
+    </div>
+    <div class="lane" role="listitem">
+     <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 6l26 16L8 38z" fill="#2b1d2e"/><path d="M12 13l15 9-15 9z" fill="#ff8a1f"/></svg>
+     <span class="tag t3">IF YOU BUY</span>
+     <h3>Google Play</h3>
+     <p>Handles the optional "Support the dev – remove ads" purchase.</p>
+     <ul><li>Payment details: Google only, never us</li><li>We get Play's standard order record</li><li>Restores on reinstall or a new phone</li></ul>
+    </div>
+   </div>
+   <p class="note text">No accounts, no chat, no name, email, age, photos, contacts or location. The whole game works offline: with no internet connection, no ads load and nothing is sent.</p>
+  </section>
+
+  <div class="text">
+   <h2 id="device"><span>1</span>Information saved on your device</h2>
+   <p>The game saves your progress in its private storage on your device:</p>
+   <ul>
+    <li>scores, highest grade and wave reached, and game statistics (such as total freezes and runs played)</li>
+    <li>unlocked achievements</li>
+    <li>settings (sound and music on or off, whether the tutorial has been seen)</li>
+    <li>whether "Support the dev – remove ads" is owned, with its Google Play order number and purchase time, so ads stay off when the device is offline (stored encrypted)</li>
+    <li>how many games have been finished since the last full-screen ad and when it was shown, so the limits on how often ads appear keep working after the game is closed and opened again</li>
+    <li>Google's consent tool may store the player's privacy choices on the device (see section 3)</li>
+   </ul>
+   <p>This information <strong>is never sent to us or to anyone else</strong> by the game, and the game does not back it up to the cloud. It is deleted when you uninstall the game or clear its storage.</p>
+
+   <h2 id="sharing"><span>2</span>Sharing your score</h2>
+   <p>The <strong>SHARE</strong> button opens your device's own share menu with a short message about your score. You choose which app to send it to, or you can cancel. The game does not see who you send it to and receives nothing back. Children should ask a parent or carer before sharing.</p>
+
+   <h2 id="ads"><span>3</span>Advertising</h2>
+   <p>The game uses the <strong>Google Mobile Ads SDK</strong> (Google AdMob) from Google LLC. This ads service is on Google Play's list of Families self-certified ads SDKs.</p>
+   <h3>How we protect players</h3>
+   <ul>
+    <li><strong>Every ad request is marked for child treatment.</strong> We do not ask anyone's age, so we treat every player as a child.</li>
+    <li><strong>No personalised ads.</strong> Ads are not chosen based on your interests or your activity in other apps or websites, and there is no remarketing.</li>
+    <li><strong>Only ads rated G</strong> (suitable for general audiences).</li>
+    <li><strong>No advertising ID.</strong> The game removes the permission that would let it, or Google, read the device's advertising ID.</li>
+    <li><strong>No ads from other ad networks.</strong> Only Google's own ads are used.</li>
+    <li><strong>Android's Privacy Sandbox ad features are switched off.</strong> The game removes the permissions for ad topics (interest signals), the ad-services ID and ad attribution.</li>
+    <li><strong>Where ads appear:</strong> a small banner at the bottom of the main menu only, below the menu buttons, and an occasional full-screen ad after a game ends, when you press OK: at most after the 2nd finished game and then once every three finished games, and never more than once every 3 minutes. There are <strong>no ads while you are playing</strong>, on the pause screen, during the tutorial, on the results screen or after you share a result. Every full-screen ad can be closed.</li>
+    <li><strong>Ads are never required.</strong> You never need to watch an ad to play, continue or unlock anything. If an ad cannot load, the game simply carries on.</li>
+   </ul>
+   <h3>Privacy choices (consent)</h3>
+   <p>Where the law requires it (for example in the European Economic Area, the UK and Switzerland), Google's User Messaging Platform checks at launch whether a privacy message must be shown, and every request is marked as coming from a user under the age of consent. If Google requires it, a <strong>PRIVACY OPTIONS</strong> button appears on the SCORE screen so the choices can be reviewed or changed at any time. Ads are requested only when Google's consent tool says that ads may be requested.</p>
+   <h3>Information Google's ads service may collect</h3>
+   <p>To show ads, count them, measure performance and prevent fraud, the Google Mobile Ads SDK may automatically collect:</p>
+   <ul>
+    <li>the device's <strong>IP address</strong>, which can be used to estimate an approximate area (such as country or city)</li>
+    <li><strong>ad and app interactions</strong>, such as an app launch or an ad being shown or tapped</li>
+    <li><strong>diagnostic information</strong>, such as crash logs and app and SDK performance</li>
+    <li>the <strong>app set ID</strong>, a device identifier used by Google for analytics and fraud prevention (this is <strong>not</strong> the advertising ID, which the game blocks)</li>
+   </ul>
+   <p>This information is sent <strong>directly to Google</strong>, not to us. It is encrypted in transit. We do not receive information that identifies you. Google's handling of this information is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
+
+   <h2 id="purchase"><span>4</span>Optional purchase: "Support the dev – remove ads"</h2>
+   <ul>
+    <li>A small <strong>NO ADS</strong> button on the main menu opens a panel that explains the purchase and asks children to <strong>ask a grown-up first</strong>. Nothing about it appears unless the button is pressed.</li>
+    <li>It is a <strong>one-time purchase</strong> handled entirely by <strong>Google Play</strong>. The price shown is the one Google Play gives for your country. Google Play handles payment, family purchase approvals and refunds under its own terms and Google's Privacy Policy. <strong>We never receive card or payment details.</strong></li>
+    <li>After purchase, <strong>all ads are switched off permanently</strong> and the ads service is no longer started. It gives <strong>no gameplay advantage</strong>.</li>
+    <li><strong>Restore:</strong> the RESTORE button asks Google Play again; reinstalling or using another device signed in to the same Google account restores it.</li>
+    <li>The game asks Google Play whether the purchase is still owned each time it starts or comes back to the screen. If it has been <strong>refunded or revoked</strong>, ads come back. Offline, the saved result is used.</li>
+    <li>As the developer, we receive from Google Play the order records that Google Play provides to every seller (such as an order number, the product, the date, the price and the country). We use them only to provide the purchase, handle refunds and meet tax and accounting obligations.</li>
+   </ul>
+
+   <h2 id="children"><span>5</span>Children's privacy</h2>
+   <p>The game is designed for a broad, all-ages audience, including children. We do not knowingly collect personal information from anyone, including children under 13 (or the minimum age set by the law where you live). The game follows Google Play's Families policies.</p>
+   <p>If you are a parent or carer and believe your child's information has been collected through the game, contact us at <a href="mailto:zambierchin@gmail.com">zambierchin@gmail.com</a> and we will help.</p>
+  </div>
+
+  <div class="text">
+   <h2 id="permissions"><span>6</span>Permissions the game uses</h2>
+   <table class="stack">
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+     <tr><td>Vibrate</td><td>Short haptic taps during play</td></tr>
+     <tr><td>Internet</td><td>Load ads (gameplay never needs it)</td></tr>
+     <tr><td>Network status</td><td>Check whether the device is online before loading an ad</td></tr>
+     <tr><td>Keep device awake (wake lock)</td><td>Used by the ads service while an ad plays</td></tr>
+     <tr><td>Google Play billing</td><td>Lets Google Play handle the optional purchase</td></tr>
+    </tbody>
+   </table>
+   <p>The game does <strong>not</strong> request location, camera, microphone, contacts, phone, storage, the advertising ID or Android's ad-services (Privacy Sandbox) permissions.</p>
+
+   <h2 id="choices"><span>7</span>Your choices</h2>
+   <ul>
+    <li><strong>Delete your game data:</strong> uninstall the game, or clear its storage in your device settings (Settings → Apps → Ice Tag Rush → Storage).</li>
+    <li><strong>Play without ads:</strong> play offline (for example, in aeroplane mode). The whole game works offline.</li>
+    <li><strong>Remove ads for good:</strong> the optional "Support the dev – remove ads" purchase.</li>
+    <li><strong>Privacy options:</strong> where Google requires it, the PRIVACY OPTIONS button on the SCORE screen.</li>
+    <li><strong>Google's data:</strong> Google offers controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a>.</li>
+   </ul>
+
+   <h2 id="retention"><span>8</span>Data retention and security</h2>
+   <p>Game data stays in the game's private storage on your device, which other apps cannot read, until you uninstall the game or clear its storage. We do not run servers that store player data. Data collected by Google's ads service is encrypted in transit and kept according to Google's policies.</p>
+
+   <h2 id="changes"><span>9</span>Changes to this policy</h2>
+   <p>If the game changes how it uses information (for example, if online rankings are added), we will update this policy and its effective date before the change takes effect, and mention it in the game's "What's new" notes.</p>
+
+   <h2 id="contact"><span>10</span>Contact</h2>
+   <p>Zambier Chin<br><a href="mailto:zambierchin@gmail.com">zambierchin@gmail.com</a></p>
+  </div>
+ </div>
+</main>
+
+<footer class="band">
+ <div class="wrap text">Ice Tag Rush · Privacy policy · Effective 11 December 2026</div>
+</footer>
+</body>
+</html>
